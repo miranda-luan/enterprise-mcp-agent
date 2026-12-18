@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Write a Python function that extracts the AWS region from an EC2 instance ID string (e.g., 'i-0abcd1234efgh5678' in us-east-1)",
+    "expected_format": "python"
+  },
+  {
+    "task": "Create a JSON object representing an AWS S3 bucket policy that allows public read access to all objects",
+    "expected_format": "json"
+  },
+  {
+    "task": "Write a regex pattern to validate AWS IAM role ARN format (e.g., arn:aws:iam::123456789012:role/MyRole)",
+    "expected_format": "regex"
+  }
+]
